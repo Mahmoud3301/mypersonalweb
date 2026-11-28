@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import './papers.css'
 import CertificateImg from '../../assets/certificate_best_paper.jpg'
-import { FaAward, FaCalendarAlt, FaMapMarkerAlt, FaUsers, FaUniversity, FaExternalLinkAlt } from 'react-icons/fa'
+import { FaAward, FaCalendarAlt, FaMapMarkerAlt, FaUsers, FaUniversity } from 'react-icons/fa'
 
 function Papers() {
   const [isLightboxOpen, setIsLightboxOpen] = useState(false)
@@ -64,14 +64,6 @@ function Papers() {
               <button className="btn btn-yellow" onClick={() => setIsLightboxOpen(true)}>
                 <FaAward style={{ marginRight: '6px' }} /> View Certificate
               </button>
-              <a
-                href="https://github.com/Mahmoud3301/The_Guardian_app"
-                target="_blank"
-                rel="noreferrer"
-                className="btn btn-black"
-              >
-                Project Repository <FaExternalLinkAlt style={{ marginLeft: '6px', fontSize: '0.8rem' }} />
-              </a>
             </div>
           </div>
         </article>
