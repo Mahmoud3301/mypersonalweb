@@ -4,8 +4,9 @@ import './nav.css'
 // Icons
 import { IoHome } from "react-icons/io5";                  // بيت واضح
 import { FaUserAlt } from "react-icons/fa";               // مستخدم
-import { FaBookOpen } from "react-icons/fa";              // كتاب مفتوح (CV / About)
-import { MdHomeRepairService } from "react-icons/md";     // Services
+import { FaBookOpen } from "react-icons/fa";              // كتاب مفتوح (Services)
+import { MdHomeRepairService } from "react-icons/md";     // Projects
+import { FaAward } from "react-icons/fa";                 // Papers / Award
 import { MdOutlineContactMail } from "react-icons/md";    // Contact
 
 function Nav() {
@@ -17,6 +18,7 @@ function Nav() {
         href="#" 
         className={activeNav === "#" ? "active" : ""} 
         onClick={() => setActiveNav('#')}
+        title="Home"
       >
         <IoHome />
       </a>
@@ -25,6 +27,7 @@ function Nav() {
         href="#about" 
         className={activeNav === "#about" ? "active" : ""} 
         onClick={() => setActiveNav('#about')}
+        title="About"
       >
         <FaUserAlt />
       </a>
@@ -33,6 +36,7 @@ function Nav() {
         href="#services" 
         className={activeNav === "#services" ? "active" : ""} 
         onClick={() => setActiveNav('#services')}
+        title="Services"
       >
         <FaBookOpen />
       </a>
@@ -41,14 +45,25 @@ function Nav() {
         href="#projects" 
         className={activeNav === "#projects" ? "active" : ""} 
         onClick={() => setActiveNav('#projects')}
+        title="Projects"
       >
         <MdHomeRepairService />
+      </a>
+
+      <a 
+        href="#papers" 
+        className={activeNav === "#papers" ? "active" : ""} 
+        onClick={() => setActiveNav('#papers')}
+        title="Papers"
+      >
+        <FaAward />
       </a>
 
       <a 
         href="#contact" 
         className={activeNav === "#contact" ? "active" : ""} 
         onClick={() => setActiveNav('#contact')}
+        title="Contact"
       >
         <MdOutlineContactMail />
       </a>
