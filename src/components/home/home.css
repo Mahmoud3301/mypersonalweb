@@ -147,10 +147,30 @@ body {
 }
 
 .cv-section h2 {
-    margin-bottom: 2.5rem;
+    margin-bottom: 0.75rem;
     font-size: 2rem;
     color: var(--color-primary);
     letter-spacing: 1px;
+}
+
+.cv-group {
+    margin-top: 1.5rem;
+}
+
+.cv-group-title {
+    color: var(--color-white);
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.cv-divider {
+    border: none;
+    height: 1px;
+    background: rgba(255, 215, 0, 0.2);
+    max-width: 75%;
+    margin: 2.5rem auto;
 }
 
 .cv-cards {
