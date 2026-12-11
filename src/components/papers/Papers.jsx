@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import './papers.css'
-import CertificateImg from '../../assets/certificate_best_paper.jpg'
+import CertificateImg from '../../assets/certificate_best_paper.webp'
 import { FaAward, FaCalendarAlt, FaMapMarkerAlt, FaUsers, FaUniversity } from 'react-icons/fa'
 
 function Papers() {
@@ -20,7 +20,7 @@ function Papers() {
             <div className="award_badge">
               <FaAward /> Best Paper Award
             </div>
-            <img src={CertificateImg} alt="Certificate of Best Paper Awarded - IC-FTAI 2026" />
+            <img src={CertificateImg} alt="Certificate of Best Paper Awarded - IC-FTAI 2026" loading="lazy" decoding="async" />
             <span className="paper_img_hint">🔍 Click to view full certificate</span>
           </div>
 

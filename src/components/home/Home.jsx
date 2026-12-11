@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import Me from '../../assets/me1.png'
+import Me from '../../assets/me1.webp'
 import CV1Page1 from '../../assets/cv1_first.png'
 import CV1Page2 from '../../assets/cv1_second.png'
 import CV2Page1 from '../../assets/cv2.png'
@@ -43,7 +43,7 @@ function Home() {
         </div>
 
         <div className="me">
-          <img src={Me} alt="Me" />
+          <img src={Me} alt="Me" decoding="async" fetchPriority="high" />
         </div>
 
         <HomeSocials />
@@ -60,11 +60,11 @@ function Home() {
           <div className="cv-cards">
             <div className="cv-card" onClick={() => openLightbox(CV1Page1)}>
               <h3>Page 1</h3>
-              <img src={CV1Page1} alt="Mahmoud Saeed CV 1 - Page 1" />
+              <img src={CV1Page1} alt="Mahmoud Saeed CV 1 - Page 1" loading="lazy" decoding="async" />
             </div>
             <div className="cv-card" onClick={() => openLightbox(CV1Page2)}>
               <h3>Page 2</h3>
-              <img src={CV1Page2} alt="Mahmoud Saeed CV 1 - Page 2" />
+              <img src={CV1Page2} alt="Mahmoud Saeed CV 1 - Page 2" loading="lazy" decoding="async" />
             </div>
           </div>
 
@@ -87,7 +87,7 @@ function Home() {
           <h3 className="cv-group-title">CV 2 — One-Page Version</h3>
           <div className="cv-cards">
             <div className="cv-card" onClick={() => openLightbox(CV2Page1)}>
-              <img src={CV2Page1} alt="Mahmoud Saeed CV 2" />
+              <img src={CV2Page1} alt="Mahmoud Saeed CV 2" loading="lazy" decoding="async" />
             </div>
           </div>
 

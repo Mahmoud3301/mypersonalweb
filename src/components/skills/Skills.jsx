@@ -34,7 +34,7 @@ function Skills() {
         {SkillsData.map(({ id, image, title, disc }) => (
           <article key={id} className="card_skill">
             <div className="icon">
-              <img src={image} alt={title} />
+              <img src={image} alt={title} loading="lazy" decoding="async" />
             </div>
             <div className="content">
               <h4>{title}</h4>

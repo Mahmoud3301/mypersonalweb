@@ -1,20 +1,20 @@
 import React from 'react'
 import './projects.css'
-import IMG1 from '../../assets/x_o.png'
+import IMG1 from '../../assets/x_o.webp'
 import IMG2 from '../../assets/lane.jpeg'
-import IMG3 from '../../assets/seg.png'
+import IMG3 from '../../assets/seg.webp'
 import IMG4 from '../../assets/object.jpeg'
 import IMG5 from '../../assets/sign.jpeg'
 import IMG6 from '../../assets/traffic.jpeg'
-import IMG7 from '../../assets/travel.png'
-import IMG8 from '../../assets/emotion.png'
+import IMG7 from '../../assets/travel.webp'
+import IMG8 from '../../assets/emotion.webp'
 import IMG9 from '../../assets/car_plate.jpg'
-import IMG10 from '../../assets/filters.png'
-import IMG11 from '../../assets/parking.png'
-import IMG12 from '../../assets/bitcoin.png'
-import IMG13 from '../../assets/gender.png'
-import IMG14 from '../../assets/cancer.png'
-import IMG15 from '../../assets/the_guardian.png'
+import IMG10 from '../../assets/filters.webp'
+import IMG11 from '../../assets/parking.webp'
+import IMG12 from '../../assets/bitcoin.webp'
+import IMG13 from '../../assets/gender.webp'
+import IMG14 from '../../assets/cancer.webp'
+import IMG15 from '../../assets/the_guardian.webp'
 const portfolioData = [
   {
     id: 0,
@@ -126,7 +126,7 @@ function Projects() {
         {portfolioData.map(({ id, image, title, github }) => (
           <article key={id} className="portfolio_item">
             <div className="portfolio_item_img">
-              <img src={image} alt={title} />
+              <img src={image} alt={title} loading="lazy" decoding="async" />
             </div>
             <h3>{title}</h3>
 

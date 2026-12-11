@@ -1,6 +1,6 @@
 import React from 'react'
 import './about.css'
-import IMageME from '../../assets/Mahmoud.png'
+import IMageME from '../../assets/Mahmoud.webp'
 import { FaAward } from "react-icons/fa";
 import { GiDiploma } from "react-icons/gi";
 import { VscFolderLibrary } from 'react-icons/vsc';
@@ -16,7 +16,7 @@ function About() {
       <div className="container about_container">
         <div className="about_me">
           <div className="about_me_image">
-            <img src={IMageME} alt="Mahmoud Saeed" />
+            <img src={IMageME} alt="Mahmoud Saeed" loading="lazy" decoding="async" />
           </div>
         </div>
 
